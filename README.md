@@ -2,7 +2,7 @@
 
 A multiplayer blocky survival game that runs in the browser on a phone or computer.
 
-**Play:** https://elijclark18-sketch.github.io/frostbound/
+**Play:** https://elijclark18-sketch.github.io/FrostBound/
 
 Explore an endless world, mine, craft tools, smelt in a furnace, cook, hunt, and collect six rare finds. Players who open the link at the same time join the same world and connect directly to each other.
 
